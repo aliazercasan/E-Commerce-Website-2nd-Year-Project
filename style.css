@@ -1,0 +1,48 @@
+/* Navigation link style*/
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.parent {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+
+.profile {
+    margin-top: -20px;
+}
+
+.background {
+    background: linear-gradient(to right, orange, pink);
+    background-size: 200% 200%;
+    animation: gradientAnimation 2s ease infinite;
+}
+
+@keyframes gradientAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* background website style*/
+.bg-website {
+    background-color: #edebeb;
+}
+
+/* category card style*/
+.bg-highlights:hover {
+    transition: ease-in;
+    border: 1px solid rgba(0, 0, 255, 0.445);
+}
